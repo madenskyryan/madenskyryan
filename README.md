@@ -1,16 +1,36 @@
-## Hi there 👋
 
-<!--
-**madenskyryan/madenskyryan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey, I'm Ryan!
 
-Here are some ideas to get you started:
+I'm a Computer Science and Interactive Media & Game Development student at Worcester Polytechnic Institute, with a minor in Spanish.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about building software and creating meaningful interactive experiences that inspire curiosity, creativity, and exploration.
+
+## Technologies & Tools
+
+**Languages:** Java, Python, Kotlin, GDScript, C++
+
+**Frameworks & Engines:** Godot, JavaFX
+
+**Developer Tools:** Git, GitHub, IntelliJ IDEA
+
+**Data Analysis:** NumPy, Pandas, Matplotlib, Seaborn
+
+## Featured Projects
+
+### [TurtTowers: Defend the Mothershell](https://github.com/JWang03/TurtTowers)
+A fully playable marine conservation tower defense game developed collaboratively in Godot.
+
+### Minesweeper
+A graphical implementation of Minesweeper developed collaboratively using Java, JavaFX, and object-oriented design principles.
+
+## Currently Exploring
+
+- Software engineering
+- Game development
+- Web development
+- Algorithms and data structures
+
+## Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/ryanmadensky)
+- [Email](mailto:ryanmadensky@gmail.com)
